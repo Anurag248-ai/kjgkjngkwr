@@ -1,0 +1,7224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========================================= -->
+    <!-- META -->
+    <!-- ========================================= -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaX | Premium Modern Website</title>
+
+    <meta name="description"
+        content="NovaX is a premium futuristic website with stunning animations, glassmorphism, responsive layout, and interactive UI.">
+
+    <meta name="keywords"
+        content="HTML CSS JavaScript Website, Modern Website, Portfolio, Landing Page, Responsive Website">
+
+    <meta name="author" content="Your Name">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#090914">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="NovaX">
+    <meta property="og:description" content="Premium Modern Animated Website">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/preview.png">
+
+    <!-- ========================================= -->
+    <!-- FAVICON -->
+    <!-- ========================================= -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- ========================================= -->
+    <!-- GOOGLE FONTS -->
+    <!-- ========================================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ========================================= -->
+    <!-- FONT AWESOME -->
+    <!-- ========================================= -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ========================================= -->
+    <!-- MAIN CSS -->
+    <!-- ========================================= -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- PRELOADER -->
+    <!-- ========================================= -->
+
+    <div id="preloader">
+
+        <div class="loader">
+
+            <div class="ring ring1"></div>
+            <div class="ring ring2"></div>
+            <div class="ring ring3"></div>
+
+            <div class="loader-text">
+                NOVAX
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- CURSOR -->
+    <!-- ========================================= -->
+
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- ========================================= -->
+    <!-- BACKGROUND -->
+    <!-- ========================================= -->
+
+    <canvas id="particles"></canvas>
+
+    <div class="gradient-bg">
+
+        <span class="g1"></span>
+        <span class="g2"></span>
+        <span class="g3"></span>
+        <span class="g4"></span>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- TOAST -->
+    <!-- ========================================= -->
+
+    <div class="toast" id="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span>
+            Welcome to NovaX
+        </span>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- SCROLL PROGRESS -->
+    <!-- ========================================= -->
+
+    <div id="progress-bar"></div>
+
+    <!-- ========================================= -->
+    <!-- PAGE WRAPPER -->
+    <!-- ========================================= -->
+
+    <div class="website">
+    <!-- ========================================= -->
+    <!-- PREMIUM GLASS NAVBAR -->
+    <!-- ========================================= -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+
+
+                <span class="logo-text">
+                    Nova<span>X</span>
+                </span>
+
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#hero" class="active">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#services">
+                        Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#portfolio">
+                        Portfolio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#team">
+                        Team
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#pricing">
+                        Pricing
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#blog">
+                        Blog
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Right Side Controls -->
+            <div class="nav-actions">
+
+                <!-- CTA -->
+                <a href="#contact" class="btn-primary">
+
+                    Get Started
+
+                    <i class="fa-solid fa-arrow-right-long"></i>
+
+                </a>
+
+            </div>
+
+            <!-- Mobile Hamburger -->
+
+            <button id="menu-btn"
+                    class="hamburger"
+                    aria-label="Open Menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================================= -->
+    <!-- MOBILE NAVIGATION -->
+    <!-- ========================================= -->
+
+    <div class="mobile-menu">
+
+        <ul>
+
+            <li><a href="#hero">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#portfolio">Portfolio</a></li>
+
+            <li><a href="#features">Features</a></li>
+
+            <li><a href="#team">Team</a></li>
+
+            <li><a href="#pricing">Pricing</a></li>
+
+            <li><a href="#faq">FAQ</a></li>
+
+            <li><a href="#blog">Blog</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <div class="mobile-buttons">
+
+            <a href="#contact" class="btn-primary">
+                Start Project
+            </a>
+
+            <button class="btn-secondary" id="mobile-theme">
+
+                <i class="fa-solid fa-circle-half-stroke"></i>
+
+                Change Theme
+
+            </button>
+
+        </div>
+
+        <!-- Social Icons -->
+
+        <div class="mobile-social">
+
+            <a href="#">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-github"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- SEARCH POPUP -->
+    <!-- ========================================= -->
+
+    <div class="search-overlay">
+
+        <div class="search-box">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ========================================= -->
+    <!-- HERO SECTION STARTS IN PART 1A-3 -->
+    <!-- ========================================= -->
+<!-- ========================================= -->
+<!-- HERO SECTION -->
+<!-- Part 1A-3.1 -->
+<!-- ========================================= -->
+
+<section id="hero" class="hero">
+
+    <!-- Decorative Background -->
+    <div class="hero-bg">
+
+        <span class="blur-circle one"></span>
+        <span class="blur-circle two"></span>
+        <span class="blur-circle three"></span>
+
+        <div class="grid-overlay"></div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <!-- Small Badge -->
+
+            <div class="hero-badge">
+
+                <i class="fa-solid fa-sparkles"></i>
+
+                <span>
+                    Next Generation Digital Experience
+                </span>
+
+            </div>
+
+            <!-- Main Heading -->
+
+            <h1 class="hero-title">
+
+                Build
+
+                <span class="gradient-text">
+                    Beautiful
+                </span>
+
+                Websites
+
+                <br>
+
+                That
+
+                <span class="outline-text">
+                    Inspire
+                </span>
+
+                Everyone.
+
+            </h1>
+
+            <!-- Animated Typing -->
+
+            <div class="typing-wrapper">
+
+                <span>
+                    We create
+                </span>
+
+                <span id="typing-text"></span>
+
+                <span class="typing-cursor">|</span>
+
+            </div>
+
+            <!-- Description -->
+
+            <p class="hero-description">
+
+                NovaX is a premium digital experience crafted with
+                modern UI, smooth animations, responsive layouts,
+                advanced JavaScript interactions, and elegant
+                glassmorphism. Designed for startups, creators,
+                businesses, and developers who want a website that
+                feels fast, immersive, and unforgettable.
+
+            </p>
+
+            <!-- Hero Buttons -->
+
+            <div class="hero-buttons">
+
+                <a href="#services" class="btn-primary">
+
+                    Get Started
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <a href="#portfolio" class="btn-secondary">
+
+                    <i class="fa-solid fa-play"></i>
+
+                    View Portfolio
+
+                </a>
+
+            </div>
+
+            <!-- Features -->
+
+            <div class="hero-features">
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>Responsive Design</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>Modern Animations</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>SEO Optimized</span>
+
+                </div>
+
+                <div class="feature">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>Fast Performance</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ===================================== -->
+        <!-- Hero Right Side Starts in Part 1A-3.2 -->
+        <!-- ===================================== -->
+
+        <div class="hero-image">
+            <!-- ===================================== -->
+            <!-- HERO IMAGE / VISUAL AREA -->
+            <!-- Part 1A-3.2 -->
+            <!-- ===================================== -->
+
+            <!-- Main Glass Card -->
+
+            <div class="hero-image-wrapper">
+
+                <!-- Decorative Rings -->
+
+                <div class="ring ring-a"></div>
+                <div class="ring ring-b"></div>
+                <div class="ring ring-c"></div>
+
+                <!-- Glow -->
+
+                <div class="hero-glow"></div>
+
+                <!-- Main Image -->
+
+                <img
+                    src="assets/images/hero-image.png"
+                    alt="Premium Digital Experience"
+                    class="main-hero-image">
+
+                <!-- Floating Card 1 -->
+
+                <div class="floating-card card-one">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <div>
+
+                        <h4>+250%</h4>
+
+                        <p>Business Growth</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Card 2 -->
+
+                <div class="floating-card card-two">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <div>
+
+                        <h4>100+</h4>
+
+                        <p>Projects</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Card 3 -->
+
+                <div class="floating-card card-three">
+
+                    <i class="fa-solid fa-star"></i>
+
+                    <div>
+
+                        <h4>4.9/5</h4>
+
+                        <p>Client Rating</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- HERO STATISTICS -->
+    <!-- ===================================== -->
+
+    <div class="hero-stats">
+
+        <div class="stat-box">
+
+            <h2 class="counter" data-target="500">0</h2>
+
+            <p>Happy Clients</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2 class="counter" data-target="120">0</h2>
+
+            <p>Web Projects</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2 class="counter" data-target="15">0</h2>
+
+            <p>Years Experience</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2 class="counter" data-target="99">0</h2>
+
+            <p>Success Rate (%)</p>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- SCROLL INDICATOR -->
+    <!-- ===================================== -->
+
+    <div class="scroll-indicator">
+
+        <span>Scroll Down</span>
+
+        <div class="mouse">
+
+            <span class="wheel"></span>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- FLOATING DECORATIONS -->
+    <!-- ===================================== -->
+
+    <div class="hero-decoration">
+
+        <span class="floating-shape shape-one"> 
+            <i class="fa-solid fa-circle"></i>
+        </span>
+
+        <span class="floating-shape shape-two">
+            <i class="fa-solid fa-square"></i>
+        </span>
+
+        <span class="floating-shape shape-three">
+            <i class="fa-solid fa-diamond"></i>
+        </span>
+
+        <span class="floating-shape shape-four">
+            <i class="fa-solid fa-star"></i>
+        </span>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- HERO SECTION ENDS -->
+<!-- ABOUT SECTION STARTS IN PART 1B -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- ABOUT SECTION -->
+<!-- Part 1B-1 -->
+<!-- ========================================= -->
+
+<section id="about" class="about section-padding">
+
+
+    <div class="container">
+
+
+        <!-- Section Heading -->
+
+        <div class="section-header reveal">
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-user-astronaut"></i>
+
+                About Us
+
+            </span>
+
+
+            <h2>
+
+                Creating Digital
+
+                <span class="gradient-text">
+                    Experiences
+                </span>
+
+                That Matter
+
+            </h2>
+
+
+            <p>
+
+                We combine creativity, technology, and strategy
+                to build websites that are visually stunning,
+                highly functional, and designed for real-world
+                success.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- About Main Content -->
+
+        <div class="about-wrapper">
+
+
+
+            <!-- About Image Area -->
+
+            <div class="about-image reveal">
+
+
+                <div class="about-image-box">
+
+
+                    <img 
+                    src="assets/images/about.png"
+                    alt="Creative Digital Team">
+
+
+                    <!-- Floating Experience Card -->
+
+                    <div class="experience-card">
+
+
+                        <div class="experience-icon">
+
+                            <i class="fa-solid fa-award"></i>
+
+                        </div>
+
+
+                        <div class="experience-text">
+
+                            <h3>
+                                10+
+                            </h3>
+
+                            <p>
+                                Years Experience
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Floating Project Card -->
+
+
+                    <div class="project-card">
+
+
+                        <i class="fa-solid fa-rocket"></i>
+
+
+                        <div>
+
+                            <strong>
+                                500+
+                            </strong>
+
+
+                            <span>
+                                Projects Completed
+                            </span>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+                </div>
+
+
+                <!-- Decorative Circle -->
+
+                <div class="about-circle"></div>
+
+
+            </div>
+
+
+
+
+
+
+            <!-- About Content -->
+
+            <div class="about-content reveal">
+
+
+
+                <h3>
+
+                    We Build Websites That
+
+                    <span class="gradient-text">
+                        Feel Alive
+                    </span>
+
+                </h3>
+
+
+
+                <p>
+
+                    Our mission is to create powerful digital
+                    platforms with modern design, smooth
+                    interactions, and exceptional performance.
+                    Every project is carefully crafted with
+                    attention to detail and user experience.
+
+                </p>
+
+
+
+
+                <!-- About Features -->
+
+
+                <div class="about-features">
+
+
+                    <div class="about-feature">
+
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-palette"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Creative Design
+                            </h4>
+
+                            <p>
+                                Unique and modern interfaces
+                                built for your brand.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+                    <div class="about-feature">
+
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-code"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Clean Development
+                            </h4>
+
+                            <p>
+                                Optimized and scalable code
+                                using latest technologies.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="about-feature">
+
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Secure Solutions
+                            </h4>
+
+                            <p>
+                                Reliable and safe digital
+                                experiences.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+                <!-- About Button -->
+
+
+                <a href="#services" class="btn-primary">
+
+
+                    Explore More
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+<!-- ========================================= -->
+<!-- ABOUT SECTION PART 1B-1 COMPLETE -->
+<!-- MORE ABOUT ELEMENTS IN PART 1B-2 -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- ADVANCED ABOUT ELEMENTS -->
+<!-- Part 1B-2 -->
+<!-- ========================================= -->
+
+
+<!-- About Statistics -->
+
+<section class="about-stats">
+
+
+    <div class="container">
+
+
+        <div class="stats-grid">
+
+
+
+            <div class="about-stat reveal">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-users"></i>
+
+                </div>
+
+
+                <h3 class="counter" data-target="5000">
+                    0
+                </h3>
+
+
+                <p>
+                    Happy Clients
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="about-stat reveal">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                </div>
+
+
+                <h3 class="counter" data-target="800">
+                    0
+                </h3>
+
+
+                <p>
+                    Projects Delivered
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="about-stat reveal">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-globe"></i>
+
+                </div>
+
+
+                <h3 class="counter" data-target="45">
+                    0
+                </h3>
+
+
+                <p>
+                    Countries Reached
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="about-stat reveal">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-trophy"></i>
+
+                </div>
+
+
+                <h3 class="counter" data-target="120">
+                    0
+                </h3>
+
+
+                <p>
+                    Awards Won
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- SKILLS SECTION -->
+<!-- ========================================= -->
+
+
+<div class="skills-wrapper container">
+
+
+    <div class="skills-content reveal">
+
+
+        <span class="section-tag">
+
+            <i class="fa-solid fa-chart-simple"></i>
+
+            Our Skills
+
+        </span>
+
+
+
+        <h3>
+
+            Powered By Modern
+
+            <span class="gradient-text">
+                Technologies
+            </span>
+
+        </h3>
+
+
+
+        <p>
+
+            We use advanced tools and technologies
+            to create fast, secure, and interactive
+            digital experiences.
+
+        </p>
+
+
+
+        <!-- Skill Bars -->
+
+
+        <div class="skill-bars">
+
+
+            <div class="skill-item">
+
+
+                <div class="skill-title">
+
+                    <span>
+                        Web Development
+                    </span>
+
+                    <span>
+                        95%
+                    </span>
+
+                </div>
+
+
+                <div class="skill-progress">
+
+                    <span style="width:95%"></span>
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="skill-item">
+
+
+                <div class="skill-title">
+
+                    <span>
+                        UI / UX Design
+                    </span>
+
+                    <span>
+                        90%
+                    </span>
+
+                </div>
+
+
+                <div class="skill-progress">
+
+                    <span style="width:90%"></span>
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="skill-item">
+
+
+                <div class="skill-title">
+
+                    <span>
+                        JavaScript Development
+                    </span>
+
+                    <span>
+                        92%
+                    </span>
+
+                </div>
+
+
+                <div class="skill-progress">
+
+                    <span style="width:92%"></span>
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="skill-item">
+
+
+                <div class="skill-title">
+
+                    <span>
+                        Performance Optimization
+                    </span>
+
+                    <span>
+                        88%
+                    </span>
+
+                </div>
+
+
+                <div class="skill-progress">
+
+                    <span style="width:88%"></span>
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+    <!-- Technology Cards -->
+
+
+    <div class="technology-area reveal">
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-brands fa-html5"></i>
+
+
+            <span>
+                HTML5
+            </span>
+
+
+        </div>
+
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-brands fa-css3-alt"></i>
+
+
+            <span>
+                CSS3
+            </span>
+
+
+        </div>
+
+
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-brands fa-js"></i>
+
+
+            <span>
+                JavaScript
+            </span>
+
+
+        </div>
+
+
+
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-brands fa-react"></i>
+
+
+            <span>
+                React
+            </span>
+
+
+        </div>
+
+
+
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-brands fa-node-js"></i>
+
+
+            <span>
+                Node.js
+            </span>
+
+
+        </div>
+
+
+
+
+
+        <div class="tech-card">
+
+
+            <i class="fa-solid fa-database"></i>
+
+
+            <span>
+                Database
+            </span>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- COMPANY JOURNEY TIMELINE -->
+<!-- ========================================= -->
+
+
+<div class="timeline container reveal">
+
+
+    <div class="timeline-line"></div>
+
+
+
+    <div class="timeline-item">
+
+
+        <div class="timeline-dot"></div>
+
+
+        <div class="timeline-card">
+
+
+            <span>
+                2018
+            </span>
+
+
+            <h4>
+                Company Founded
+            </h4>
+
+
+            <p>
+
+                Started our journey with a vision
+                to create better digital products.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <div class="timeline-item">
+
+
+        <div class="timeline-dot"></div>
+
+
+        <div class="timeline-card">
+
+
+            <span>
+                2021
+            </span>
+
+
+            <h4>
+                Global Expansion
+            </h4>
+
+
+            <p>
+
+                Expanded our services and worked
+                with clients worldwide.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <div class="timeline-item">
+
+
+        <div class="timeline-dot"></div>
+
+
+        <div class="timeline-card">
+
+
+            <span>
+                2026
+            </span>
+
+
+            <h4>
+                Future Innovation
+            </h4>
+
+
+            <p>
+
+                Building next-generation AI powered
+                digital experiences.
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+</div>
+
+
+<!-- ========================================= -->
+<!-- ABOUT SECTION COMPLETE -->
+<!-- SERVICES SECTION STARTS IN PART 1C -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- SERVICES SECTION -->
+<!-- Part 1C -->
+<!-- ========================================= -->
+
+
+<section id="services" class="services section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Our Services
+
+            </span>
+
+
+
+            <h2>
+
+                Powerful Solutions For Your
+
+                <span class="gradient-text">
+                    Digital Growth
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                From stunning websites to advanced digital
+                solutions, we create experiences that help
+                businesses grow faster and smarter.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+        <!-- Services Grid -->
+
+
+        <div class="services-grid">
+
+
+
+
+
+            <!-- Service Card 1 -->
+
+
+            <div class="service-card reveal">
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    Web Development
+
+                </h3>
+
+
+
+                <p>
+
+                    High-performance websites built with
+                    modern technologies, clean code,
+                    and scalable architecture.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    01
+                </span>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Service Card 2 -->
+
+
+            <div class="service-card reveal featured-service">
+
+
+                <div class="popular-badge">
+
+                    Popular
+
+                </div>
+
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-palette"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    UI / UX Design
+
+                </h3>
+
+
+
+                <p>
+
+                    Beautiful interfaces designed with
+                    user psychology, creativity,
+                    and modern design principles.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    02
+                </span>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Service Card 3 -->
+
+
+            <div class="service-card reveal">
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-mobile-screen"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    Mobile Development
+
+                </h3>
+
+
+
+                <p>
+
+                    Responsive mobile applications
+                    delivering smooth experiences
+                    across all devices.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    03
+                </span>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Service Card 4 -->
+
+
+            <div class="service-card reveal">
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    AI Solutions
+
+                </h3>
+
+
+
+                <p>
+
+                    Intelligent automation and AI-powered
+                    solutions to improve productivity.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    04
+                </span>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Service Card 5 -->
+
+
+            <div class="service-card reveal">
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    Digital Marketing
+
+                </h3>
+
+
+
+                <p>
+
+                    Data-driven strategies that increase
+                    visibility, traffic, and conversions.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    05
+                </span>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Service Card 6 -->
+
+
+            <div class="service-card reveal">
+
+
+                <div class="service-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+
+
+                <h3>
+
+                    Cyber Security
+
+                </h3>
+
+
+
+                <p>
+
+                    Protecting digital products with
+                    secure development practices.
+
+                </p>
+
+
+
+                <a href="#" class="service-link">
+
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+                <span class="card-number">
+                    06
+                </span>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+        <!-- ================================= -->
+        <!-- SERVICE PROCESS -->
+        <!-- ================================= -->
+
+
+
+        <div class="process-section reveal">
+
+
+
+            <div class="process-title">
+
+
+                <h3>
+
+                    Our Working
+
+                    <span class="gradient-text">
+                        Process
+                    </span>
+
+                </h3>
+
+
+                <p>
+
+                    A simple and effective workflow
+                    to transform your ideas into reality.
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <div class="process-grid">
+
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        01
+                    </div>
+
+
+                    <i class="fa-solid fa-lightbulb"></i>
+
+
+                    <h4>
+                        Discover
+                    </h4>
+
+
+                    <p>
+                        Understanding goals,
+                        requirements, and ideas.
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        02
+                    </div>
+
+
+                    <i class="fa-solid fa-pen-ruler"></i>
+
+
+                    <h4>
+                        Design
+                    </h4>
+
+
+                    <p>
+                        Creating modern layouts
+                        and user experiences.
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        03
+                    </div>
+
+
+                    <i class="fa-solid fa-laptop-code"></i>
+
+
+                    <h4>
+                        Develop
+                    </h4>
+
+
+                    <p>
+                        Building fast and reliable
+                        digital solutions.
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        04
+                    </div>
+
+
+                    <i class="fa-solid fa-rocket"></i>
+
+
+                    <h4>
+                        Launch
+                    </h4>
+
+
+                    <p>
+                        Delivering and optimizing
+                        the final product.
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ========================================= -->
+<!-- SERVICES SECTION COMPLETE -->
+<!-- FEATURES SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- FEATURES SECTION -->
+<!-- Part 1D -->
+<!-- ========================================= -->
+
+
+<section id="features" class="features section-padding">
+
+
+    <div class="container">
+
+
+        <!-- Section Header -->
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                Powerful Features
+
+            </span>
+
+
+
+            <h2>
+
+                Everything You Need For A
+
+                <span class="gradient-text">
+                    Perfect Website
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Our websites are built with modern
+                technology, stunning visuals, and
+                powerful features to deliver the best
+                digital experience.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+        <!-- Features Main Grid -->
+
+
+        <div class="features-grid">
+
+
+
+
+
+            <!-- Feature 1 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        01
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    Lightning Fast
+
+                    Performance
+
+                </h3>
+
+
+
+                <p>
+
+                    Optimized code, fast loading,
+                    and smooth interactions for
+                    the best user experience.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Feature 2 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        02
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    Fully Responsive
+
+                    Design
+
+                </h3>
+
+
+
+                <p>
+
+                    Perfectly adapted for mobile,
+                    tablet, desktop, and large
+                    screens.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Feature 3 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        03
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    Secure
+
+                    Architecture
+
+                </h3>
+
+
+
+                <p>
+
+                    Advanced security practices
+                    to keep your website safe
+                    and reliable.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Feature 4 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        04
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    SEO Optimized
+
+                    Structure
+
+                </h3>
+
+
+
+                <p>
+
+                    Search engine friendly design
+                    to improve visibility and
+                    rankings.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Feature 5 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        05
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    Easy
+
+                    Customization
+
+                </h3>
+
+
+
+                <p>
+
+                    Flexible structure allowing
+                    simple updates and changes.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Feature 6 -->
+
+
+            <div class="feature-card reveal">
+
+
+                <div class="feature-top">
+
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-headset"></i>
+
+                    </div>
+
+
+                    <span class="feature-number">
+                        06
+                    </span>
+
+
+                </div>
+
+
+
+                <h3>
+
+                    24/7 Support
+
+                    System
+
+                </h3>
+
+
+
+                <p>
+
+                    Continuous assistance and
+                    improvements whenever
+                    needed.
+
+                </p>
+
+
+
+                <div class="feature-line"></div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- WHY CHOOSE US SECTION -->
+        <!-- ================================= -->
+
+
+        <div class="why-wrapper">
+
+
+
+            <div class="why-image reveal">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="dashboard-header">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+
+
+                    <div class="dashboard-content">
+
+
+                        <div class="chart-box">
+
+                            <div class="chart-line"></div>
+
+                        </div>
+
+
+
+                        <div class="mini-cards">
+
+
+                            <div></div>
+
+                            <div></div>
+
+                            <div></div>
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+            <div class="why-content reveal">
+
+
+                <span class="section-tag">
+
+                    <i class="fa-solid fa-star"></i>
+
+                    Why Choose Us
+
+                </span>
+
+
+
+
+                <h3>
+
+                    We Create More Than
+
+                    Just Websites
+
+                </h3>
+
+
+
+                <p>
+
+                    We focus on performance,
+                    creativity, and user experience
+                    to create digital products that
+                    make a real impact.
+
+                </p>
+
+
+
+
+
+                <ul class="why-list">
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Modern UI with premium design
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Clean and scalable development
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Advanced animations and effects
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Optimized for speed and SEO
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+
+
+                <a href="#contact" class="btn-primary">
+
+                    Start Your Project
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ========================================= -->
+<!-- FEATURES SECTION COMPLETE -->
+<!-- PORTFOLIO SECTION STARTS NEXT -->
+<!-- ========================================= -->
+<!-- ========================================= -->
+<!-- PORTFOLIO SECTION -->
+<!-- Part 1E -->
+<!-- ========================================= -->
+
+
+<section id="portfolio" class="portfolio section-padding">
+
+
+    <div class="container">
+
+
+        <!-- Section Header -->
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-briefcase"></i>
+
+                Our Portfolio
+
+            </span>
+
+
+
+            <h2>
+
+                Projects That Show Our
+
+                <span class="gradient-text">
+                    Creativity
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Explore our latest work including
+                websites, applications, branding,
+                and digital experiences.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+        <!-- Portfolio Filter -->
+
+
+        <div class="portfolio-filter reveal">
+
+
+            <button class="filter-btn active"
+                    data-filter="all">
+
+                All
+
+            </button>
+
+
+
+            <button class="filter-btn"
+                    data-filter="web">
+
+                Web Design
+
+            </button>
+
+
+
+            <button class="filter-btn"
+                    data-filter="app">
+
+                Apps
+
+            </button>
+
+
+
+            <button class="filter-btn"
+                    data-filter="ui">
+
+                UI/UX
+
+            </button>
+
+
+
+            <button class="filter-btn"
+                    data-filter="branding">
+
+                Branding
+
+            </button>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Portfolio Grid -->
+
+
+        <div class="portfolio-grid">
+
+
+
+
+
+            <!-- Project 1 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="web">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project1.jpg"
+                         alt="Website Project">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        Web Design
+                    </span>
+
+
+
+                    <h3>
+                        Modern Business Website
+                    </h3>
+
+
+
+                    <p>
+
+                        Responsive website with
+                        premium animations.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Project 2 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="app">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project2.jpg"
+                         alt="Mobile App">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        Mobile App
+                    </span>
+
+
+
+                    <h3>
+                        Smart Application UI
+                    </h3>
+
+
+
+                    <p>
+
+                        Clean mobile experience
+                        with smooth interaction.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Project 3 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="ui">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project3.jpg"
+                         alt="Dashboard UI">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        UI/UX Design
+                    </span>
+
+
+
+                    <h3>
+                        Analytics Dashboard
+                    </h3>
+
+
+
+                    <p>
+
+                        Data visualization with
+                        modern interface.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Project 4 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="branding">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project4.jpg"
+                         alt="Brand Design">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        Branding
+                    </span>
+
+
+
+                    <h3>
+                        Creative Brand Identity
+                    </h3>
+
+
+
+                    <p>
+
+                        Complete visual identity
+                        for a modern company.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Project 5 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="web">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project5.jpg"
+                         alt="Ecommerce Website">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        Web Development
+                    </span>
+
+
+
+                    <h3>
+                        Ecommerce Platform
+                    </h3>
+
+
+
+                    <p>
+
+                        Fast online shopping
+                        experience.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Project 6 -->
+
+
+            <div class="portfolio-card reveal"
+                 data-category="ui">
+
+
+
+                <div class="portfolio-image">
+
+
+                    <img src="assets/images/project6.jpg"
+                         alt="Creative Design">
+
+
+
+                    <div class="portfolio-overlay">
+
+
+                        <button class="view-project">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+
+
+                        <a href="#">
+
+                            <i class="fa-solid fa-link"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="portfolio-info">
+
+
+                    <span>
+                        Creative UI
+                    </span>
+
+
+
+                    <h3>
+                        Future Interface Design
+                    </h3>
+
+
+
+                    <p>
+
+                        Futuristic concept with
+                        immersive visuals.
+
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- PROJECT COUNTER BANNER -->
+        <!-- ================================= -->
+
+
+        <div class="portfolio-banner reveal">
+
+
+            <div>
+
+
+                <h3>
+
+                    Have A Project In Mind?
+
+                </h3>
+
+
+                <p>
+
+                    Let's create something amazing
+                    together.
+
+                </p>
+
+
+            </div>
+
+
+
+            <a href="#contact"
+               class="btn-primary">
+
+
+                Discuss Project
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+            </a>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- LIGHTBOX -->
+<!-- ========================================= -->
+
+
+<div class="portfolio-lightbox">
+
+
+    <button class="close-lightbox">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+
+
+    <img src=""
+         alt="Preview Image"
+         class="lightbox-image">
+
+
+</div>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- PORTFOLIO SECTION COMPLETE -->
+<!-- TEAM SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- TEAM SECTION -->
+<!-- Part 1F -->
+<!-- ========================================= -->
+
+
+<section id="team" class="team section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-users"></i>
+
+                Our Team
+
+            </span>
+
+
+
+            <h2>
+
+                Meet The Creative
+
+                <span class="gradient-text">
+                    Minds
+                </span>
+
+                Behind NovaX
+
+            </h2>
+
+
+
+            <p>
+
+                A passionate team of designers,
+                developers, and strategists creating
+                innovative digital solutions.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Team Grid -->
+
+
+        <div class="team-grid">
+
+
+
+
+
+            <!-- Member 1 -->
+
+
+            <div class="team-card reveal">
+
+
+
+                <div class="team-image">
+
+
+                    <img src="assets/images/team1.jpg"
+                         alt="Team Member">
+
+
+
+                    <div class="team-social">
+
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="team-info">
+
+
+                    <h3>
+                        Alex Carter
+                    </h3>
+
+
+                    <span>
+                        Creative Director
+                    </span>
+
+
+
+                    <p>
+
+                        Leading design strategy
+                        and creative innovation.
+
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Member 2 -->
+
+
+            <div class="team-card reveal">
+
+
+
+                <div class="team-image">
+
+
+                    <img src="assets/images/team2.jpg"
+                         alt="Team Member">
+
+
+
+                    <div class="team-social">
+
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="team-info">
+
+
+                    <h3>
+                        Sophia Williams
+                    </h3>
+
+
+                    <span>
+                        UI/UX Designer
+                    </span>
+
+
+
+                    <p>
+
+                        Designing beautiful
+                        user experiences.
+
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Member 3 -->
+
+
+            <div class="team-card reveal">
+
+
+
+                <div class="team-image">
+
+
+                    <img src="assets/images/team3.jpg"
+                         alt="Team Member">
+
+
+
+                    <div class="team-social">
+
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="team-info">
+
+
+                    <h3>
+                        Daniel Smith
+                    </h3>
+
+
+                    <span>
+                        Lead Developer
+                    </span>
+
+
+
+                    <p>
+
+                        Building scalable and
+                        powerful applications.
+
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Member 4 -->
+
+
+            <div class="team-card reveal">
+
+
+
+                <div class="team-image">
+
+
+                    <img src="assets/images/team4.jpg"
+                         alt="Team Member">
+
+
+
+                    <div class="team-social">
+
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+
+                        <a href="#">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="team-info">
+
+
+                    <h3>
+                        Emma Johnson
+                    </h3>
+
+
+                    <span>
+                        Marketing Expert
+                    </span>
+
+
+
+                    <p>
+
+                        Creating strategies that
+                        grow digital brands.
+
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- TEAM STATS -->
+        <!-- ================================= -->
+
+
+
+        <div class="team-stats reveal">
+
+
+
+            <div class="team-stat">
+
+
+                <i class="fa-solid fa-user-group"></i>
+
+
+                <h3 class="counter"
+                    data-target="25">
+
+                    0
+
+                </h3>
+
+
+                <p>
+                    Team Members
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="team-stat">
+
+
+                <i class="fa-solid fa-code"></i>
+
+
+                <h3 class="counter"
+                    data-target="150">
+
+                    0
+
+                </h3>
+
+
+                <p>
+                    Developers
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="team-stat">
+
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+
+                <h3 class="counter"
+                    data-target="300">
+
+                    0
+
+                </h3>
+
+
+                <p>
+                    Ideas Created
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="team-stat">
+
+
+                <i class="fa-solid fa-award"></i>
+
+
+                <h3 class="counter"
+                    data-target="50">
+
+                    0
+
+                </h3>
+
+
+                <p>
+                    Awards Won
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- TEAM SECTION COMPLETE -->
+<!-- TESTIMONIAL SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- TESTIMONIALS SECTION -->
+<!-- Part 1G -->
+<!-- ========================================= -->
+
+
+<section id="testimonials" class="testimonials section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-comment-dots"></i>
+
+                Testimonials
+
+            </span>
+
+
+
+            <h2>
+
+                What Our Clients
+
+                <span class="gradient-text">
+                    Say About Us
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Real feedback from people who
+                trusted us to transform their
+                digital ideas into reality.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Testimonial Slider Wrapper -->
+
+
+        <div class="testimonial-slider reveal">
+
+
+
+            <div class="testimonial-track">
+
+
+
+
+
+                <!-- Review 1 -->
+
+
+                <div class="testimonial-card">
+
+
+
+                    <div class="quote-icon">
+
+                        <i class="fa-solid fa-quote-left"></i>
+
+                    </div>
+
+
+
+                    <p class="review-text">
+
+                        NovaX completely transformed
+                        our online presence. The design,
+                        speed, and user experience are
+                        beyond expectations.
+
+                    </p>
+
+
+
+
+                    <div class="client-info">
+
+
+                        <img src="assets/images/client1.jpg"
+                             alt="Client">
+
+
+
+                        <div>
+
+
+                            <h4>
+                                Michael Anderson
+                            </h4>
+
+
+                            <span>
+                                CEO, TechVision
+                            </span>
+
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+                    <div class="rating">
+
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Review 2 -->
+
+
+                <div class="testimonial-card">
+
+
+
+                    <div class="quote-icon">
+
+                        <i class="fa-solid fa-quote-left"></i>
+
+                    </div>
+
+
+
+                    <p class="review-text">
+
+                        The team delivered a beautiful
+                        website with amazing animations
+                        and excellent performance.
+                        Highly recommended.
+
+                    </p>
+
+
+
+
+                    <div class="client-info">
+
+
+                        <img src="assets/images/client2.jpg"
+                             alt="Client">
+
+
+
+                        <div>
+
+
+                            <h4>
+                                Olivia Martinez
+                            </h4>
+
+
+                            <span>
+                                Startup Founder
+                            </span>
+
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+                    <div class="rating">
+
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Review 3 -->
+
+
+                <div class="testimonial-card">
+
+
+
+                    <div class="quote-icon">
+
+                        <i class="fa-solid fa-quote-left"></i>
+
+                    </div>
+
+
+
+                    <p class="review-text">
+
+                        Professional, creative, and
+                        reliable. They understood our
+                        vision and created exactly what
+                        we needed.
+
+                    </p>
+
+
+
+
+                    <div class="client-info">
+
+
+                        <img src="assets/images/client3.jpg"
+                             alt="Client">
+
+
+
+                        <div>
+
+
+                            <h4>
+                                James Wilson
+                            </h4>
+
+
+                            <span>
+                                Product Manager
+                            </span>
+
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+                    <div class="rating">
+
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Review 4 -->
+
+
+                <div class="testimonial-card">
+
+
+
+                    <div class="quote-icon">
+
+                        <i class="fa-solid fa-quote-left"></i>
+
+                    </div>
+
+
+
+                    <p class="review-text">
+
+                        Outstanding quality and
+                        attention to detail. Our users
+                        love the new experience.
+
+                    </p>
+
+
+
+
+                    <div class="client-info">
+
+
+                        <img src="assets/images/client4.jpg"
+                             alt="Client">
+
+
+
+                        <div>
+
+
+                            <h4>
+                                Emma Davis
+                            </h4>
+
+
+                            <span>
+                                Brand Manager
+                            </span>
+
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+                    <div class="rating">
+
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+                        <i class="fa-solid fa-star"></i>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Slider Controls -->
+
+
+        <div class="testimonial-controls reveal">
+
+
+            <button class="testimonial-prev">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+            </button>
+
+
+
+
+            <div class="testimonial-dots">
+
+                <span class="active"></span>
+
+                <span></span>
+
+                <span></span>
+
+                <span></span>
+
+            </div>
+
+
+
+
+            <button class="testimonial-next">
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- TRUST INDICATORS -->
+        <!-- ================================= -->
+
+
+
+        <div class="trust-section reveal">
+
+
+            <div class="trust-item">
+
+
+                <i class="fa-solid fa-face-smile"></i>
+
+
+                <h3>
+                    98%
+                </h3>
+
+
+                <p>
+                    Client Satisfaction
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="trust-item">
+
+
+                <i class="fa-solid fa-clock"></i>
+
+
+                <h3>
+                    24/7
+                </h3>
+
+
+                <p>
+                    Support Available
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="trust-item">
+
+
+                <i class="fa-solid fa-globe"></i>
+
+
+                <h3>
+                    45+
+                </h3>
+
+
+                <p>
+                    Countries Served
+                </p>
+
+
+            </div>
+
+
+
+
+
+            <div class="trust-item">
+
+
+                <i class="fa-solid fa-thumbs-up"></i>
+
+
+                <h3>
+                    5K+
+                </h3>
+
+
+                <p>
+                    Positive Reviews
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- TESTIMONIAL SECTION COMPLETE -->
+<!-- PRICING SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- PRICING SECTION -->
+<!-- Part 1H -->
+<!-- ========================================= -->
+
+
+<section id="pricing" class="pricing section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-tags"></i>
+
+                Pricing Plans
+
+            </span>
+
+
+
+            <h2>
+
+                Simple Plans For Your
+
+                <span class="gradient-text">
+                    Growth
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Choose a flexible plan designed
+                to match your project needs and
+                business goals.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Pricing Toggle -->
+
+
+        <div class="pricing-toggle reveal">
+
+
+            <span>
+                Monthly
+            </span>
+
+
+            <label class="switch">
+
+
+                <input type="checkbox"
+                       id="price-switch">
+
+
+                <span class="slider"></span>
+
+
+            </label>
+
+
+            <span>
+                Yearly
+            </span>
+
+
+            <div class="discount-badge">
+
+                Save 25%
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Pricing Cards -->
+
+
+        <div class="pricing-grid">
+
+
+
+
+
+
+            <!-- Starter Plan -->
+
+
+            <div class="price-card reveal">
+
+
+
+                <div class="price-header">
+
+
+                    <div class="price-icon">
+
+
+                        <i class="fa-solid fa-seedling"></i>
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Starter
+
+                    </h3>
+
+
+
+                    <p>
+
+                        Perfect for personal projects
+
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="price">
+
+
+                    <span class="currency">
+                        $
+                    </span>
+
+
+                    <h2 class="monthly-price">
+                        49
+                    </h2>
+
+
+                    <span class="period">
+                        /month
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <ul class="price-features">
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Basic Website Design
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Responsive Layout
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Basic SEO Setup
+
+                    </li>
+
+
+
+                    <li class="disabled">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                        Advanced Animation
+
+                    </li>
+
+
+
+                    <li class="disabled">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                        Priority Support
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+
+                <a href="#contact"
+                   class="price-btn">
+
+
+                    Choose Plan
+
+
+                </a>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Professional Plan -->
+
+
+            <div class="price-card featured reveal">
+
+
+
+                <div class="popular-label">
+
+                    Most Popular
+
+                </div>
+
+
+
+
+                <div class="price-header">
+
+
+                    <div class="price-icon">
+
+
+                        <i class="fa-solid fa-rocket"></i>
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Professional
+
+                    </h3>
+
+
+
+                    <p>
+
+                        Best for growing businesses
+
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="price">
+
+
+                    <span class="currency">
+                        $
+                    </span>
+
+
+                    <h2 class="monthly-price">
+                        99
+                    </h2>
+
+
+                    <span class="period">
+                        /month
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <ul class="price-features">
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Premium Website Design
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Advanced Animations
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        SEO Optimization
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Analytics Integration
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Priority Support
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+
+                <a href="#contact"
+                   class="price-btn active">
+
+
+                    Get Started
+
+
+                </a>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Enterprise Plan -->
+
+
+            <div class="price-card reveal">
+
+
+
+                <div class="price-header">
+
+
+                    <div class="price-icon">
+
+
+                        <i class="fa-solid fa-building"></i>
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Enterprise
+
+                    </h3>
+
+
+
+                    <p>
+
+                        For large organizations
+
+                    </p>
+
+
+                </div>
+
+
+
+
+
+                <div class="price">
+
+
+                    <span class="currency">
+                        $
+                    </span>
+
+
+                    <h2>
+                        249
+                    </h2>
+
+
+                    <span class="period">
+                        /month
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <ul class="price-features">
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Custom Development
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Dedicated Team
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Advanced Security
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Custom Integrations
+
+                    </li>
+
+
+
+                    <li>
+
+                        <i class="fa-solid fa-check"></i>
+
+                        24/7 Premium Support
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+
+                <a href="#contact"
+                   class="price-btn">
+
+
+                    Contact Us
+
+
+                </a>
+
+
+
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- PRICING CTA -->
+        <!-- ================================= -->
+
+
+
+        <div class="pricing-cta reveal">
+
+
+            <div class="cta-content">
+
+
+                <h3>
+
+                    Need A Custom Solution?
+
+                </h3>
+
+
+                <p>
+
+                    Let's create a plan that perfectly
+                    fits your business requirements.
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <a href="#contact"
+               class="btn-primary">
+
+
+                Talk To Expert
+
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+
+            </a>
+
+
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- PRICING SECTION COMPLETE -->
+<!-- FAQ SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- FAQ SECTION -->
+<!-- Part 1I -->
+<!-- ========================================= -->
+
+
+<section id="faq" class="faq section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-circle-question"></i>
+
+                FAQ
+
+            </span>
+
+
+
+            <h2>
+
+                Frequently Asked
+
+                <span class="gradient-text">
+                    Questions
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Find answers to common questions
+                about our services, process,
+                and solutions.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- FAQ Layout -->
+
+
+        <div class="faq-wrapper">
+
+
+
+
+
+
+            <!-- FAQ Left Content -->
+
+
+            <div class="faq-info reveal">
+
+
+                <div class="faq-image">
+
+
+                    <img src="assets/images/faq.png"
+                         alt="FAQ Illustration">
+
+
+                </div>
+
+
+
+
+                <h3>
+
+                    Still Have Questions?
+
+                </h3>
+
+
+
+                <p>
+
+                    Our team is always ready to help
+                    you with any questions or project
+                    requirements.
+
+                </p>
+
+
+
+
+                <a href="#contact"
+                   class="btn-primary">
+
+
+                    Contact Support
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- FAQ Accordion -->
+
+
+            <div class="faq-container reveal">
+
+
+
+
+
+
+                <!-- Question 1 -->
+
+
+                <div class="faq-item active">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            How long does it take to build
+                            a website?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            Project duration depends on
+                            complexity. A standard website
+                            usually takes a few weeks,
+                            while advanced platforms may
+                            require more time.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Question 2 -->
+
+
+                <div class="faq-item">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            Do you provide custom website
+                            designs?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            Yes. Every website is designed
+                            according to your brand identity,
+                            goals, and target audience.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Question 3 -->
+
+
+                <div class="faq-item">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            Which technologies do you use?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            We use modern technologies
+                            including HTML5, CSS3, JavaScript,
+                            React, Node.js, databases,
+                            and advanced development tools.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Question 4 -->
+
+
+                <div class="faq-item">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            Is the website optimized for
+                            mobile devices?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            Absolutely. All websites are
+                            fully responsive and optimized
+                            for smartphones, tablets,
+                            desktops, and large screens.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Question 5 -->
+
+
+                <div class="faq-item">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            Do you provide maintenance
+                            after launch?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            Yes. We provide maintenance,
+                            updates, security improvements,
+                            and technical support based
+                            on your plan.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Question 6 -->
+
+
+                <div class="faq-item">
+
+
+                    <button class="faq-question">
+
+
+                        <span>
+
+                            Can you improve an existing
+                            website?
+
+                        </span>
+
+
+
+                        <i class="fa-solid fa-plus"></i>
+
+
+                    </button>
+
+
+
+                    <div class="faq-answer">
+
+
+                        <p>
+
+                            Yes. We can redesign,
+                            optimize performance, improve
+                            UI/UX, and add modern features
+                            to existing websites.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- FAQ HELP BANNER -->
+        <!-- ================================= -->
+
+
+        <div class="faq-banner reveal">
+
+
+            <div class="faq-banner-icon">
+
+
+                <i class="fa-solid fa-headset"></i>
+
+
+            </div>
+
+
+
+            <div>
+
+
+                <h3>
+
+                    Need More Help?
+
+                </h3>
+
+
+                <p>
+
+                    Talk with our experts and get
+                    personalized solutions.
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <a href="#contact"
+               class="btn-secondary">
+
+
+                Chat With Us
+
+
+                <i class="fa-solid fa-message"></i>
+
+
+            </a>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- FAQ SECTION COMPLETE -->
+<!-- BLOG SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- BLOG SECTION -->
+<!-- Part 1J -->
+<!-- ========================================= -->
+
+
+<section id="blog" class="blog section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-newspaper"></i>
+
+                Latest Articles
+
+            </span>
+
+
+
+            <h2>
+
+                Insights &
+
+                <span class="gradient-text">
+                    Knowledge
+                </span>
+
+            </h2>
+
+
+
+            <p>
+
+                Discover useful articles, trends,
+                tutorials, and insights about design,
+                technology, and digital growth.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Featured Blog -->
+
+
+        <div class="featured-blog reveal">
+
+
+
+            <div class="featured-image">
+
+
+                <img src="assets/images/blog-featured.jpg"
+                     alt="Featured Article">
+
+
+                <span class="blog-category">
+
+                    Technology
+
+                </span>
+
+
+            </div>
+
+
+
+
+
+            <div class="featured-content">
+
+
+                <div class="blog-meta">
+
+
+                    <span>
+
+                        <i class="fa-solid fa-calendar"></i>
+
+                        July 19, 2026
+
+                    </span>
+
+
+
+                    <span>
+
+                        <i class="fa-solid fa-user"></i>
+
+                        NovaX Team
+
+                    </span>
+
+
+
+                </div>
+
+
+
+
+
+                <h3>
+
+                    The Future Of Modern Web
+                    Development And Digital Experiences
+
+                </h3>
+
+
+
+
+                <p>
+
+                    Explore how advanced animations,
+                    artificial intelligence, and modern
+                    frameworks are changing the way
+                    websites are designed and built.
+
+                </p>
+
+
+
+
+                <a href="#"
+                   class="read-more">
+
+
+                    Read Full Article
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- Blog Grid -->
+
+
+        <div class="blog-grid">
+
+
+
+
+
+            <!-- Article 1 -->
+
+
+            <article class="blog-card reveal">
+
+
+
+                <div class="blog-image">
+
+
+                    <img src="assets/images/blog1.jpg"
+                         alt="Web Design">
+
+
+                    <span>
+
+                        Design
+
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <div class="blog-content">
+
+
+                    <div class="blog-date">
+
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        July 10, 2026
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        How To Create A Premium
+                        Website Design
+
+                    </h3>
+
+
+
+
+                    <p>
+
+                        Learn important principles
+                        behind modern UI/UX design.
+
+                    </p>
+
+
+
+
+                    <a href="#">
+
+                        Read More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </article>
+
+
+
+
+
+
+
+
+
+            <!-- Article 2 -->
+
+
+            <article class="blog-card reveal">
+
+
+
+                <div class="blog-image">
+
+
+                    <img src="assets/images/blog2.jpg"
+                         alt="AI Technology">
+
+
+                    <span>
+
+                        AI
+
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <div class="blog-content">
+
+
+                    <div class="blog-date">
+
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        July 05, 2026
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Artificial Intelligence In
+                        Web Development
+
+                    </h3>
+
+
+
+
+                    <p>
+
+                        Understanding how AI tools
+                        improve development workflows.
+
+                    </p>
+
+
+
+
+                    <a href="#">
+
+                        Read More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </article>
+
+
+
+
+
+
+
+
+
+            <!-- Article 3 -->
+
+
+            <article class="blog-card reveal">
+
+
+
+                <div class="blog-image">
+
+
+                    <img src="assets/images/blog3.jpg"
+                         alt="Performance">
+
+
+                    <span>
+
+                        Performance
+
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <div class="blog-content">
+
+
+                    <div class="blog-date">
+
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        June 28, 2026
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Website Optimization
+                        Techniques
+
+                    </h3>
+
+
+
+
+                    <p>
+
+                        Improve speed, SEO, and
+                        user experience.
+
+                    </p>
+
+
+
+
+                    <a href="#">
+
+                        Read More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </article>
+
+
+
+
+
+
+
+
+
+            <!-- Article 4 -->
+
+
+            <article class="blog-card reveal">
+
+
+
+                <div class="blog-image">
+
+
+                    <img src="assets/images/blog4.jpg"
+                         alt="Coding">
+
+
+                    <span>
+
+                        Development
+
+                    </span>
+
+
+                </div>
+
+
+
+
+
+                <div class="blog-content">
+
+
+                    <div class="blog-date">
+
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        June 20, 2026
+
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Writing Clean And
+                        Scalable Code
+
+                    </h3>
+
+
+
+
+                    <p>
+
+                        Best practices for creating
+                        maintainable applications.
+
+                    </p>
+
+
+
+
+                    <a href="#">
+
+                        Read More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </article>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- NEWSLETTER SECTION -->
+        <!-- ================================= -->
+
+
+        <div class="newsletter reveal">
+
+
+
+            <div class="newsletter-content">
+
+
+                <div class="newsletter-icon">
+
+
+                    <i class="fa-solid fa-envelope"></i>
+
+
+                </div>
+
+
+
+
+                <div>
+
+
+                    <h3>
+
+                        Subscribe To Our Newsletter
+
+                    </h3>
+
+
+                    <p>
+
+                        Get the latest updates,
+                        tutorials, and technology news.
+
+                    </p>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+            <form class="newsletter-form">
+
+
+                <input type="email"
+                       placeholder="Enter your email"
+                       required>
+
+
+
+                <button type="submit">
+
+
+                    Subscribe
+
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+
+                </button>
+
+
+            </form>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- BLOG SECTION COMPLETE -->
+<!-- CONTACT SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- CONTACT SECTION -->
+<!-- Part 1K -->
+<!-- ========================================= -->
+
+
+<section id="contact" class="contact section-padding">
+
+
+    <div class="container">
+
+
+
+        <!-- Section Header -->
+
+
+        <div class="section-header reveal">
+
+
+            <span class="section-tag">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+                Contact Us
+
+            </span>
+
+
+
+            <h2>
+
+                Let's Create Something
+
+                <span class="gradient-text">
+                    Amazing
+                </span>
+
+                Together
+
+            </h2>
+
+
+
+            <p>
+
+                Have a project idea? Send us a message
+                and our team will get back to you.
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- Contact Wrapper -->
+
+
+        <div class="contact-wrapper">
+
+
+
+
+
+
+
+
+            <!-- Contact Information -->
+
+
+            <div class="contact-info reveal">
+
+
+
+
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <h4>
+                            Location
+                        </h4>
+
+
+                        <p>
+                            New York, United States
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <h4>
+                            Email
+                        </h4>
+
+
+                        <p>
+                            hello@novax.com
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <h4>
+                            Phone
+                        </h4>
+
+
+                        <p>
+                            +1 234 567 890
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <h4>
+                            Working Hours
+                        </h4>
+
+
+                        <p>
+                            Mon - Fri : 9AM - 6PM
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+                <!-- Social Links -->
+
+
+                <div class="contact-social">
+
+
+                    <h4>
+                        Follow Us
+                    </h4>
+
+
+
+                    <div>
+
+
+                        <a href="#">
+
+                            <i class="fab fa-facebook-f"></i>
+
+                        </a>
+
+
+
+                        <a href="#">
+
+                            <i class="fab fa-instagram"></i>
+
+                        </a>
+
+
+
+                        <a href="#">
+
+                            <i class="fab fa-linkedin-in"></i>
+
+                        </a>
+
+
+
+                        <a href="#">
+
+                            <i class="fab fa-github"></i>
+
+                        </a>
+
+
+
+                        <a href="#">
+
+                            <i class="fab fa-x-twitter"></i>
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Contact Form -->
+
+
+            <div class="contact-form-box reveal">
+
+
+
+                <form id="contact-form">
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+                        <div class="input-box">
+
+
+                            <label>
+                                Full Name
+                            </label>
+
+
+
+                            <input type="text"
+                                   name="name"
+                                   placeholder="Your Name"
+                                   required>
+
+
+                        </div>
+
+
+
+
+
+                        <div class="input-box">
+
+
+                            <label>
+                                Email Address
+                            </label>
+
+
+
+                            <input type="email"
+                                   name="email"
+                                   placeholder="Your Email"
+                                   required>
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+                        <div class="input-box">
+
+
+                            <label>
+                                Phone Number
+                            </label>
+
+
+
+                            <input type="tel"
+                                   name="phone"
+                                   placeholder="Your Phone">
+
+
+                        </div>
+
+
+
+
+
+                        <div class="input-box">
+
+
+                            <label>
+                                Subject
+                            </label>
+
+
+
+                            <input type="text"
+                                   name="subject"
+                                   placeholder="Project Subject">
+
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+                    <div class="input-box full">
+
+
+                        <label>
+                            Message
+                        </label>
+
+
+
+                        <textarea name="message"
+                                  rows="6"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+                    <button type="submit"
+                            class="btn-primary">
+
+
+                        Send Message
+
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+
+                    </button>
+
+
+
+
+                </form>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- MAP AREA -->
+        <!-- ================================= -->
+
+
+        <div class="map-container reveal">
+
+
+            <div class="map-placeholder">
+
+
+                <i class="fa-solid fa-map-location-dot"></i>
+
+
+                <h3>
+                    Google Map
+                </h3>
+
+
+                <p>
+                    Interactive map location
+                    will appear here.
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- ================================= -->
+        <!-- CONTACT CTA -->
+        <!-- ================================= -->
+
+
+        <div class="contact-cta reveal">
+
+
+            <div>
+
+
+                <h3>
+
+                    Ready To Start Your Project?
+
+                </h3>
+
+
+
+                <p>
+
+                    Let's turn your idea into
+                    a powerful digital experience.
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <a href="#hero"
+               class="btn-secondary">
+
+
+                Back To Top
+
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+
+            </a>
+
+
+
+        </div>
+
+
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ========================================= -->
+<!-- CONTACT SECTION COMPLETE -->
+<!-- FOOTER SECTION STARTS NEXT -->
+<!-- ========================================= -->
+ <!-- ========================================= -->
+<!-- FOOTER SECTION -->
+<!-- Part 1L -->
+<!-- ========================================= -->
+
+
+<footer class="footer">
+
+
+
+    <div class="container">
+
+
+
+        <!-- Footer Main Grid -->
+
+
+        <div class="footer-grid">
+
+
+
+
+
+
+            <!-- Brand Column -->
+
+
+            <div class="footer-brand">
+
+
+                <a href="#"
+                   class="logo footer-logo">
+
+
+                    <div class="logo-icon">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                    </div>
+
+
+                    <span class="logo-text">
+
+                        Nova<span>X</span>
+
+                    </span>
+
+
+                </a>
+
+
+
+
+
+                <p>
+
+                    Creating premium digital experiences
+                    with modern design, powerful
+                    technology, and innovative solutions.
+
+                </p>
+
+
+
+
+
+                <div class="footer-social">
+
+
+                    <a href="#">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-linkedin-in"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-github"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-x-twitter"></i>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Quick Links -->
+
+
+            <div class="footer-column">
+
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+
+
+                <ul>
+
+
+                    <li>
+
+                        <a href="#hero">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#about">
+
+                            About
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#services">
+
+                            Services
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#portfolio">
+
+                            Portfolio
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#contact">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Services Links -->
+
+
+            <div class="footer-column">
+
+
+                <h3>
+
+                    Services
+
+                </h3>
+
+
+
+                <ul>
+
+
+                    <li>
+
+                        <a href="#">
+
+                            Web Development
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#">
+
+                            UI/UX Design
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#">
+
+                            Mobile Apps
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#">
+
+                            AI Solutions
+
+                        </a>
+
+                    </li>
+
+
+
+                    <li>
+
+                        <a href="#">
+
+                            Digital Marketing
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+            <!-- Newsletter -->
+
+
+            <div class="footer-column newsletter-footer">
+
+
+                <h3>
+
+                    Newsletter
+
+                </h3>
+
+
+
+
+                <p>
+
+                    Subscribe to get updates,
+                    news, and special offers.
+
+                </p>
+
+
+
+
+
+                <form class="footer-newsletter">
+
+
+                    <input type="email"
+                           placeholder="Your email"
+                           required>
+
+
+
+
+                    <button type="submit">
+
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+
+                    </button>
+
+
+
+                </form>
+
+
+
+
+
+                <small>
+
+                    We respect your privacy.
+
+                </small>
+
+
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- Footer Bottom -->
+
+
+        <div class="footer-bottom">
+
+
+
+            <p>
+
+                © 2026 NovaX. All Rights Reserved.
+
+            </p>
+
+
+
+
+            <div class="footer-links">
+
+
+                <a href="#">
+
+                    Privacy Policy
+
+                </a>
+
+
+
+                <a href="#">
+
+                    Terms & Conditions
+
+                </a>
+
+
+
+                <a href="#">
+
+                    Cookies
+
+                </a>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+</footer>
+
+
+
+
+
+
+
+
+
+<!-- ========================================= -->
+<!-- SCROLL TO TOP BUTTON -->
+<!-- ========================================= -->
+
+
+<button id="scroll-top"
+        class="scroll-top">
+
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+
+</button>
+
+
+
+
+
+
+
+
+
+<!-- ========================================= -->
+<!-- WEBSITE HTML CONTENT COMPLETE -->
+<!-- ========================================= -->
+
+
+</div>
+
+
+<!-- ========================================= -->
+<!-- JAVASCRIPT FILE -->
+<!-- ========================================= -->
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
